@@ -79,7 +79,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'cinemadb',                    
         'USER': 'postgres',                  
-        'PASSWORD': 'scripted57',    
+        'PASSWORD': '12345',    
         'HOST': 'localhost',                
         'PORT': '5432',  }
 }

@@ -1,11 +1,11 @@
 {% extends 'main/base.html' %}
 {% load static %}
 
-{% block title %}Главная - Кинотеатр "Экран"{% endblock %}
+{% block title %}Главная {% endblock %}
 
 {% block content %}
 <div class="hero-section mb-5 text-center text-white py-5 rounded" >
-    <h1 class="display-4 fw-bold">Добро пожаловать в кинотеатр "Экран"</h1>
+    <h1 class="display-4 fw-bold">Добро пожаловать в кинотеатр "Губка Боб"</h1>
     <p class="lead">Лучшие фильмы в комфортных залах</p>
     <a href="{% url 'main:session_list' %}" class="btn btn-primary btn-lg mt-3">
         Посмотреть расписание

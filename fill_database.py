@@ -194,7 +194,6 @@ def create_users():
     users = [
         {'username': 'user1', 'email': 'user1@mail.ru', 'password': '123456', 'role': 'user'},
         {'username': 'user2', 'email': 'user2@mail.ru', 'password': '123456', 'role': 'user'},
-        {'username': 'manager', 'email': 'manager@cinema.ru', 'password': 'manager123', 'role': 'admin'},
         {'username': 'user3', 'email': 'user3@mail.ru', 'password': '123456', 'role': 'user'},
     ]
     
